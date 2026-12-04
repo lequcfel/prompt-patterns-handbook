@@ -30,9 +30,9 @@ This handbook bridges that gap with **side-by-side "weak vs. strong" examples**â
 ## Roadmap
 
 - [x] Project setup and core structure
-- [ ] Core prompting principles guide
-- [ ] Writing & editing before-and-after patterns
-- [ ] Learning & research before-and-after patterns
+- [x] Core prompting principles guide
+- [x] Writing & editing before-and-after patterns
+- [x] Learning & research before-and-after patterns
 - [ ] Productivity & planning patterns
 - [ ] Common prompting mistakes & how to fix them
 
